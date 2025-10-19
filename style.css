@@ -1,0 +1,69 @@
+/* GENERAL STYLES */
+body {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, #004aad, #0076d1);
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: linear-gradient(rgba(0,0,50,0.6), rgba(0,0,100,0.6)), url('images/school-bg.jpg') center/cover no-repeat;
+  height: 100vh;
+}
+.btn-gradient {
+  background: linear-gradient(90deg, #0076d1, #00c3ff);
+  color: white;
+  border: none;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* FACULTY CARDS */
+.faculty-card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.faculty-card img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+.faculty-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.card-title {
+  color: #004aad;
+  font-weight: 600;
+}
+
+/* TEXT GRADIENT */
+.text-gradient {
+  background: linear-gradient(90deg, #0076d1, #00c3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* VISION SECTION */
+.vision-section {
+  background: linear-gradient(120deg, #0076d1, #00c3ff);
+}
+
+/* FOOTER */
+.footer {
+  background: linear-gradient(90deg, #004aad, #0076d1);
+}
+.footer i {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.footer i:hover {
+  transform: scale(1.2);
+  color: #00c3ff;
+}
